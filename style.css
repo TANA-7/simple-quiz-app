@@ -1,0 +1,137 @@
+/* ----------------------- Global Styles ----------------------- */
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: #457b9d;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-div {
+  background-color: #fff;
+  width: 40%;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+}
+
+.hidden {
+  display: none;
+}
+
+/* ----------------------- Start & End Screens ----------------------- */
+.start h1,
+.end h1 {
+  margin: 10px;
+  color: #1d3557;
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.start p,
+.end p {
+  margin: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.start button,
+.next-btn,
+#restart_btn {
+  margin: 10px;
+  background-color: #1d3557;
+  color: #fff;
+  padding: 10px 40px;
+  font-size: 20px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.start button:hover,
+.next-btn:hover {
+  transform: scale(1.03);
+}
+
+/* ----------------------- Questions Screen ----------------------- */
+.questions .question {
+  margin: 10px;
+}
+
+.questions .board {
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: solid #1d3557 2px;
+  padding: 10px 5px;
+}
+
+.questions .answers {
+  display: flex;
+  flex-direction: column;
+}
+
+.questions .answers button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  text-align: left;
+  font-size: 20px;
+  background-color: #caf0f8;
+  border: none;
+  font-weight: 700;
+  color: #1d3557;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.questions .answers button:hover {
+  background-color: #a9edfa;
+}
+.progress-bar{
+  height: 10px;
+  background-color: #fff;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.progress{
+  height: 100%;
+  background-color: #1d3557;
+  width: 0%;
+  transition: width 0.3 ease;
+}
+/* ----------------------- Button States ----------------------- */
+.answered {
+  pointer-events: none;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.wrong-answer {
+  background-color: #e63946 !important;
+  color: #fff !important;
+}
+
+.correct-answer {
+  background-color: #70e000 !important;
+  color: #fff !important;
+}
+.result-info {
+  background-color: #a9edfa;
+  color: #1d3557;
+  width: 80%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+}

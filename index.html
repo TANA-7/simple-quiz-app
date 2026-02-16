@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="content-div">
+
+        <!-- Start Screen -->
+        <div class="start" id="start_div">
+          <h1>Quiz Time!</h1>
+          <p>Test your knowledge with these fun questions</p>
+          <button id="start_btn">Start Quiz</button>
+        </div>
+
+        <!-- Questions Screen -->
+        <div class="questions hidden" id="questions_div">
+          <h1 class="question" id="question"></h1>
+          <div class="board">
+            <p>
+              Question <span id="currentQuestion"></span> of
+              <span id="numberOfQuestions"></span>
+            </p>
+            <p>score: <span id="score"></span></p>
+          </div>
+          <div class="answers">
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+            <button class="answer"></button>
+          </div>
+          <div class="progress-bar"><div class="progress"></div></div>
+          <button class="next-btn" style="display: none">Next</button>
+        </div>
+
+        <!-- End Screen -->
+        <div class="end hidden" id="endGame_div">
+          <h1>Quiz Is End</h1>
+          <div class="result-info">
+             <p id="end-p"></p>
+          <p>
+            Your score is <span id="end-score"></span> out of
+            <span id="numberOfQuestionsInEnd"></span>
+          </p>
+          </div>
+          <button id="restart_btn">Restart</button>
+        </div>
+
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
